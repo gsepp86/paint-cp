@@ -1,5 +1,9 @@
 # Paint CP
 
+## Anteprima
+
+![Interfaccia di Paint CP su Windows](paint_cp_anteprima.png)
+
 Paint CP è un programma di disegno e fotoritocco leggero, scritto in Rust, pensato per
 Windows ma funzionante anche su Linux e macOS. Serve per le piccole modifiche alle foto
 e per disegnare al volo con la semplicità del vecchio Paint, aggiungendo però gli
